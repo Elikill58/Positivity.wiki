@@ -6,5 +6,10 @@ It's a web interface which is used to manage Negativity's informations.
 
 It have been made for [Negativity v2](https://www.spigotmc.org/resources/86874/) (premium). No support will be made if you are using this with free version.
 
+## How to install ?
 
-Other part are in writing, and will come soon after others pages editings.
+You can find a complete install and first configuration wiki [here](https://github.com/Elikill58/Positivity/wiki/How-to-install-and-configure-%3F).
+
+## How to use ?
+
+To know how to use Positivity and see some example of content, you can find a wiki [here](https://github.com/Elikill58/Positivity/wiki/How-to-use-%3F).

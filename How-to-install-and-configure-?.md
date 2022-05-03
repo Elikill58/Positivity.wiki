@@ -31,3 +31,9 @@ About "on header" config (link/server name) are for this (on top left) :
 In the screen, the example of "server name" is "Local". The objective is to set your server name instead of "Negativity" or something.
 
 ### Everything done !
+
+# Re-installation
+
+To re-install Positivity, you just have to remove the file `include/settings.txt`. You can also directly change it.
+
+_**Warn:**_ If you change the selected database to another one which didn't have a Positivty installation, you will have issues because users will not be added. 
